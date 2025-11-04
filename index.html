@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Daniel Ikhine - Business & Data Professional</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* GLOBAL STYLES */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        font-family: "Inter", sans-serif;
+        color: #222;
+        line-height: 1.7;
+        background: #fefefe;
+      }
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+      section {
+        padding: 100px 20px;
+      }
+      h2 {
+        font-size: 2.5rem;
+        margin-bottom: 60px;
+        text-align: center;
+        color: #111;
+        position: relative;
+      }
+      h2::after {
+        content: "";
+        display: block;
+        width: 60px;
+        height: 3px;
+        background: #222;
+        margin: 15px auto 0;
+        border-radius: 2px;
+      }
+
+      /* HERO */
+      header {
+        position: relative;
+        background: url("righty.jpg") no-repeat center center/cover;
+        height: 90vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+      }
+      header::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+      }
+      .hero-content {
+        position: relative;
+        z-index: 1;
+        max-width: 800px;
+        padding: 0 20px;
+      }
+      header h1 {
+        font-size: 3.5rem;
+        margin-bottom: 20px;
+        font-weight: 700;
+        text-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+      }
+      header p {
+        font-size: 1.5rem;
+        margin-bottom: 30px;
+      }
+      .cta-btn {
+        display: inline-block;
+        padding: 15px 40px;
+        background: #222;
+        color: white;
+        font-weight: 600;
+        border-radius: 50px;
+        transition: 0.4s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      .cta-btn:hover {
+        background: #555;
+        transform: translateY(-3px);
+      }
+
+      /* SERVICES */
+      .services {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .service-card {
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+        padding: 40px 25px;
+        width: 300px;
+        text-align: center;
+        transition: 0.4s;
+      }
+      .service-card:hover {
+        transform: translateY(-10px) scale(1.03);
+        box-shadow: 0 25px 40px rgba(0, 0, 0, 0.08);
+      }
+      .service-card h3 {
+        margin-bottom: 15px;
+        font-size: 1.4rem;
+        font-weight: 600;
+      }
+      .service-card p {
+        font-size: 1rem;
+        color: #555;
+      }
+
+      /* BRANDS */
+      .brands {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      .brand-card {
+        flex: 1 1 150px;
+        max-width: 180px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+        background: #fff;
+        border-radius: 20px;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.05);
+        transition: transform 0.3s, box-shadow 0.3s;
+      }
+      .brand-card:hover {
+        transform: translateY(-10px) scale(1.05);
+        box-shadow: 0 25px 40px rgba(0, 0, 0, 0.1);
+      }
+      .brand-card img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* MISSION & VISION */
+      .mission-vision {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 30px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .mission,
+      .vision {
+        flex: 1;
+        min-width: 300px;
+        background: linear-gradient(135deg, #222, #444);
+        color: white;
+        border-radius: 20px;
+        padding: 50px 30px;
+        text-align: left;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        transition: transform 0.3s;
+      }
+      .mission:hover,
+      .vision:hover {
+        transform: translateY(-10px) scale(1.02);
+      }
+
+      /* ABOUT */
+      .about {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 50px;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+      .about img {
+        flex: 1 1 300px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 20px;
+        box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+      }
+      .about-text {
+        flex: 2 1 400px;
+        color: #333;
+      }
+      .about-text p {
+        margin-bottom: 20px;
+      }
+
+      /* CONTACT */
+      .contact {
+        text-align: center;
+      }
+      .contact a {
+        display: inline-block;
+        margin: 10px 20px;
+        padding: 15px 35px;
+        background: #222;
+        color: white;
+        border-radius: 50px;
+        font-weight: 600;
+        transition: 0.4s;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      .contact a:hover {
+        background: #555;
+        transform: translateY(-3px);
+      }
+
+      /* FOOTER */
+      footer {
+        background: #111;
+        color: white;
+        text-align: center;
+        padding: 50px 20px;
+        font-size: 0.95rem;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        .mission-vision,
+        .about {
+          flex-direction: column;
+          text-align: center;
+        }
+        .about img {
+          margin-bottom: 20px;
+        }
+        .about-text,
+        .mission,
+        .vision {
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- HERO -->
+    <header>
+      <div class="hero-content">
+        <h1>Daniel Ikhine</h1>
+        <p>Helping SMEs grow smarter and compete better</p>
+        <a href="#contact" class="cta-btn">Get in Touch</a>
+      </div>
+    </header>
+
+    <!-- SERVICES -->
+    <section>
+      <h2>Services We Offer</h2>
+      <div class="services">
+        <div class="service-card">
+          <h3>Consumer Satisfaction Report & Analysis</h3>
+          <p>
+            Turning customer data into actionable insights for better decisions.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Market Research</h3>
+          <p>Understanding your market, competitors, and customer needs.</p>
+        </div>
+        <div class="service-card">
+          <h3>Data Aggregation</h3>
+          <p>
+            Collecting and combining data from multiple sources efficiently.
+          </p>
+        </div>
+        <div class="service-card">
+          <h3>Business Strategy</h3>
+          <p>Creating strategies that drive growth and long-term success.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANDS WORKED WITH -->
+    <section>
+      <h2>Brands Worked With</h2>
+      <div class="brands">
+        <div class="brand-card">
+          <img src="./academy.png" alt="RightMinds Academy" />
+        </div>
+        <div class="brand-card">
+          <img src="./osas chop.png" alt="OsasChops" />
+        </div>
+        <div class="brand-card">
+          <img src="./chowspacev.jpg" alt="Chowspace" />
+        </div>
+        <div class="brand-card"><img src="./kadpick.png" alt="KADPick" /></div>
+      </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section>
+      <h2>Mission & Vision</h2>
+      <div class="mission-vision">
+        <div class="mission">
+          <h3>Mission</h3>
+          <p>Helping SMEs grow smarter and compete better.</p>
+        </div>
+        <div class="vision">
+          <h3>Vision</h3>
+          <p>
+            To empower African SMEs to become globally competitive and locally
+            impactful.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section>
+      <h2>About Daniel</h2>
+      <div class="about">
+        <img src="righty.jpg" alt="Daniel Ikhine" />
+        <div class="about-text">
+          <p>
+            Ikhine Daniel is a smart business and people professional with over
+            5 years of experience leading multicultural and multinational teams.
+            He has delivered exceptional results across Agriculture, Logistics,
+            Education, Food, Trade, and Real Estate sectors.
+          </p>
+          <p>
+            Daniel has worked with brands such as RightMinds Academy, Reisty,
+            OsasChops, GO7, Streetnomics, KADPick, and more. Currently, he
+            serves as a Researcher and Export Business Manager at Streetnomics,
+            leading data mining, business development, and problem analysis in
+            Nigeria’s import and export sector.
+          </p>
+          <p>
+            He holds a First-Class Honours Degree in Agricultural Extension and
+            Rural Development from the Federal University of Agriculture,
+            Abeokuta, and a Master’s Degree in International Management from the
+            Africa Business School, UM6P.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact">
+        <a href="tel:+2348133604183">Call: +2348133604183</a>
+        <a href="mailto:Ikhineodia@gmail.com">Email</a>
+        <a href="http://linkedin.com/in/daniel-ikhine" target="_blank"
+          >LinkedIn</a
+        >
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>&copy; 2025 Daniel Ikhine. All Rights Reserved.</footer>
+  </body>
+</html>
